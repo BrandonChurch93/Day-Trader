@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-11-29 00:02 UTC
+Last updated: 2026-11-29 08:52 UTC
 
 What has been tested and what happened. Read it after `AGENTS.md`. If another page disagrees with this one about a result, this page stands. What gets tested next is in `docs/QUEUE.md`. Words and test names are in `docs/GLOSSARY.md`.
 
@@ -15,6 +15,7 @@ What has been tested and what happened. Read it after `AGENTS.md`. If another pa
 
 Newest first. See [the scorecard](research/95_where_we_stand_after_32_tests.md) for the full scored list.
 
+- 2026-11-29 1:20 AM MT, card E17's first exits closed (queue 153, ledger 242): MEASURED from `desk_e17.py alive` and the card's public counts (`practice/forward/E17_log.json`), 27 wakes, 7 open scans, 14 scout calls with 14 good replies, none failed and none skipped for want of a runner; on card S the first day-old positions closed on all three lines, which makes 2 closed pairs of the 240 the card is judged at. The entry, hold and exit path now works end to end. No profit figure is read before the judging point.
 - 2026-11-28 5:00 PM MT, card E16's first daily wake ran on time (queue 152, ledger 241): MEASURED from the card's own public counts (`practice/forward/E16_log.json`), 1 wake, none late or missed, a roster of 20 coins, 3 pretend buys attempted and 3 filled on each line, 4 displayed spreads logged; the card now reads OBSERVING. The other loggers, card E12 among them, came through the same minute. Three fills are far too few to read a cost from, and no profit figure is read before the card's judging point.
 - 2026-11-28 1:53 AM MT, card E17 (ledger 242): the first open scan ran at 1:20 AM MT and the scout calls got through. MEASURED from `desk_e17.py alive`: 2 scout calls, 2 good replies, 0 failed, 0 skipped for want of a runner; the two scout lines and the random line each took one pretend entry on card S, exits due in 24 hours. This shows the hand-off works; it says nothing yet about whether a scout picks better than chance (judged at 240 closed pairs). Side measurement, off repo: a model credential inherited by a long-running job stopped working between 177 and 182 minutes after launch (one probe), which matches card E15's failure about 191 minutes after its launch.
 - 2026-11-27 10:47 PM MT, card E17 started (the live desk rebuilt, ledger 242, queue 153). Card E15 was closed at 10:42 PM MT with nothing read (5 wakes, 2 scout calls, both refused, no closed pair). E17 keeps every trading rule of E15; the one change is how a scout is reached: the desk hands each request to a small runner that a live helper runs for the minutes of each window, because a long-running job cannot call a model. MEASURED before the start: 68 tests pass, both scout models answered a live check through the runner, and the independent auditor returned CLEAR at build `eb073c6` after three NOT CLEAR rounds. First wake 11:20 PM MT; the first open scan of card S is at 1:20 AM MT on Nov 28. No result yet.
