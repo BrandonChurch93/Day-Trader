@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-11-29 08:52 UTC
+Last updated: 2026-11-29 20:55 UTC
 
 What has been tested and what happened. Read it after `AGENTS.md`. If another page disagrees with this one about a result, this page stands. What gets tested next is in `docs/QUEUE.md`. Words and test names are in `docs/GLOSSARY.md`.
 
@@ -15,6 +15,7 @@ What has been tested and what happened. Read it after `AGENTS.md`. If another pa
 
 Newest first. See [the scorecard](research/95_where_we_stand_after_32_tests.md) for the full scored list.
 
+- 2026-11-29 1:20 PM MT, card E17 passed its early plumbing check (queue 153, ledger 242): MEASURED from `desk_e17.py alive` and the card's public counts (`practice/forward/E17_log.json`), 39 wakes, 10 open scans, 20 scout calls with 20 good replies, none failed and none skipped for want of a runner. The card's repair stop (more than 5 failed scout replies in the first 20 calls, the check the first build E15 could not have met) can no longer trigger. Card S has 10 signals and 4 closed pairs per comparison of the 240 it is judged at; cards W and F have had no signal yet. This is a statement about the hand-off working, not about whether a scout picks better than chance. No profit figure is read before the judging point.
 - 2026-11-29 1:20 AM MT, card E17's first exits closed (queue 153, ledger 242): MEASURED from `desk_e17.py alive` and the card's public counts (`practice/forward/E17_log.json`), 27 wakes, 7 open scans, 14 scout calls with 14 good replies, none failed and none skipped for want of a runner; on card S the first day-old positions closed on all three lines, which makes 2 closed pairs of the 240 the card is judged at. The entry, hold and exit path now works end to end. No profit figure is read before the judging point.
 - 2026-11-28 5:00 PM MT, card E16's first daily wake ran on time (queue 152, ledger 241): MEASURED from the card's own public counts (`practice/forward/E16_log.json`), 1 wake, none late or missed, a roster of 20 coins, 3 pretend buys attempted and 3 filled on each line, 4 displayed spreads logged; the card now reads OBSERVING. The other loggers, card E12 among them, came through the same minute. Three fills are far too few to read a cost from, and no profit figure is read before the card's judging point.
 - 2026-11-28 1:53 AM MT, card E17 (ledger 242): the first open scan ran at 1:20 AM MT and the scout calls got through. MEASURED from `desk_e17.py alive`: 2 scout calls, 2 good replies, 0 failed, 0 skipped for want of a runner; the two scout lines and the random line each took one pretend entry on card S, exits due in 24 hours. This shows the hand-off works; it says nothing yet about whether a scout picks better than chance (judged at 240 closed pairs). Side measurement, off repo: a model credential inherited by a long-running job stopped working between 177 and 182 minutes after launch (one probe), which matches card E15's failure about 191 minutes after its launch.
