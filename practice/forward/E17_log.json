@@ -11,14 +11,18 @@
       "closed_pairs": {
         "scout-rule": 0
       },
-      "entries_by_line_and_status": {},
+      "entries_by_line_and_status": {
+        "random:ok": 1,
+        "rule:ok": 1,
+        "scout:ok": 1
+      },
       "judging_count": 150,
       "open_by_line": {
-        "random": 0,
-        "rule": 0,
-        "scout": 0
+        "random": 1,
+        "rule": 1,
+        "scout": 1
       },
-      "signals": 0,
+      "signals": 1,
       "void_filters": 0
     },
     "S": {
@@ -72,17 +76,17 @@
     "limit": 5,
     "of": 20
   },
-  "scout_calls": 20,
+  "scout_calls": 21,
   "scout_error_status": {},
   "scout_ignored_replies": 0,
   "scout_no_runner": 0,
   "scout_status": {
-    "ok": 20
+    "ok": 21
   },
   "status": "STARTED",
   "stop": null,
   "void_reasons": {},
   "wake_counts": {
-    "wake": 39
+    "wake": 41
   }
 }
