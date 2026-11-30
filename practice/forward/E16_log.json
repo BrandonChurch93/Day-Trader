@@ -9,7 +9,7 @@
     "n": 4,
     "p90_bp": 23.001202616148106
   },
-  "follow_observations": 3,
+  "follow_observations": 9,
   "interrupted_wakes": 0,
   "late_wakes": 0,
   "lines": {
@@ -76,5 +76,5 @@
   "roster_count": 20,
   "status": "OBSERVING",
   "unavailable_wakes": 0,
-  "wakes": 1
+  "wakes": 2
 }

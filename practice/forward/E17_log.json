@@ -4,12 +4,12 @@
   "cards": {
     "F": {
       "closed_by_line": {
-        "random": 0,
-        "rule": 0,
-        "scout": 0
+        "random": 1,
+        "rule": 1,
+        "scout": 1
       },
       "closed_pairs": {
-        "scout-rule": 0
+        "scout-rule": 1
       },
       "entries_by_line_and_status": {
         "random:ok": 1,
@@ -18,28 +18,28 @@
       },
       "judging_count": 150,
       "open_by_line": {
-        "random": 1,
-        "rule": 1,
-        "scout": 1
+        "random": 0,
+        "rule": 0,
+        "scout": 0
       },
       "signals": 1,
       "void_filters": 0
     },
     "S": {
       "closed_by_line": {
-        "random": 4,
-        "scout_second": 2,
-        "scout_small": 4
+        "random": 5,
+        "scout_second": 3,
+        "scout_small": 5
       },
       "closed_pairs": {
-        "scout_second-random": 4,
-        "scout_small-random": 4
+        "scout_second-random": 5,
+        "scout_small-random": 5
       },
       "entries_by_line_and_status": {
-        "random:ok": 10,
-        "scout_second:ok": 8,
+        "random:ok": 11,
+        "scout_second:ok": 9,
         "scout_second:pass": 2,
-        "scout_small:ok": 10
+        "scout_small:ok": 11
       },
       "judging_count": 240,
       "open_by_line": {
@@ -47,7 +47,7 @@
         "scout_second": 6,
         "scout_small": 6
       },
-      "signals": 10,
+      "signals": 11,
       "void_filters": 0
     },
     "W": {
@@ -76,17 +76,17 @@
     "limit": 5,
     "of": 20
   },
-  "scout_calls": 21,
+  "scout_calls": 23,
   "scout_error_status": {},
   "scout_ignored_replies": 0,
   "scout_no_runner": 0,
   "scout_status": {
-    "ok": 21
+    "ok": 23
   },
   "status": "STARTED",
   "stop": null,
   "void_reasons": {},
   "wake_counts": {
-    "wake": 41
+    "wake": 43
   }
 }
