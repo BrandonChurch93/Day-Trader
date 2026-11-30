@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-11-30 00:52 UTC
+Last updated: 2026-11-30 21:03 UTC
 
 What has been tested and what happened. Read it after `AGENTS.md`. If another page disagrees with this one about a result, this page stands. What gets tested next is in `docs/QUEUE.md`. Words and test names are in `docs/GLOSSARY.md`.
 
@@ -15,6 +15,7 @@ What has been tested and what happened. Read it after `AGENTS.md`. If another pa
 
 Newest first. See [the scorecard](research/95_where_we_stand_after_32_tests.md) for the full scored list.
 
+- 2026-11-30 2:05 PM MT, card E07 (ETF closure payout watch): the first closing quote, HFSP, was not recorded. MEASURED: the lead agent ran the logger 96 seconds after the close and the data read failed; the data key refuses quotes less than 15 minutes old (HTTP 403, "subscription does not permit querying recent SIP data"). The card allows one try per fund, so HFSP stays `missing_or_insufficient`. 19 funds remain; the logger now runs no earlier than 20 minutes after the close (`docs/QUEUE.md`, standing chore).
 - 2026-11-29 5:20 PM MT, card E17's card F closed its first pair, and card E16 made its second daily wake (queue 153 and ledger 242; ledger 241): MEASURED from `desk_e17.py alive`, `forward_e16.py alive` and the public counts (`practice/forward/E17_log.json`, `practice/forward/E16_log.json`). E17: 43 wakes, 11 open scans, 23 scout calls with 23 good replies; card F's two-hour positions closed on all three lines, 1 closed pair of the 150 it is judged at; card S has 11 signals and 5 closed pairs per comparison of 240; card W has had no signal. E16: 2 daily wakes, both on time, none missed; 3 pretend buys attempted and filled per line, no sell yet. No profit figure is read before a judging point.
 - 2026-11-29 3:20 PM MT, card E17's card F took its first signal (queue 153, ledger 242): MEASURED from `desk_e17.py alive` and the card's public counts (`practice/forward/E17_log.json`), at the 3:20 PM MT wake Bitcoin's two-hour move met card F's trigger (a fall of 1.5% or more) and the scout, rule and random lines each took one pretend entry, held 2 hours. 41 wakes, 21 scout calls with 21 good replies. Card F is judged at 150 closed pairs; this is the first. Card S stands at 10 signals and 4 closed pairs per comparison; card W has had no signal. No profit figure is read before a judging point.
 - 2026-11-29 1:20 PM MT, card E17 passed its early plumbing check (queue 153, ledger 242): MEASURED from `desk_e17.py alive` and the card's public counts (`practice/forward/E17_log.json`), 39 wakes, 10 open scans, 20 scout calls with 20 good replies, none failed and none skipped for want of a runner. The card's repair stop (more than 5 failed scout replies in the first 20 calls, the check the first build E15 could not have met) can no longer trigger. Card S has 10 signals and 4 closed pairs per comparison of the 240 it is judged at; cards W and F have had no signal yet. This is a statement about the hand-off working, not about whether a scout picks better than chance. No profit figure is read before the judging point.

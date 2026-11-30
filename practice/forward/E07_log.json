@@ -389,6 +389,18 @@
    "stated_liquidation_or_payout_date": "2026-12-18",
    "target_maturity_etf": true,
    "ticker": "IBTG"
+  },
+  {
+   "day": "2026-11-30",
+   "early_close": false,
+   "kind": "quote",
+   "made_utc": "2026-11-30T21:01:36Z",
+   "packet_sha256": "9f6818a0a3e54789d1c658887342eacfc22bd40530f4e15f08255b4dda3d4d80",
+   "prev": "3fe23461451fe5bea64fdbff7bde5517b207ad2c65f864002120bd8efd670653",
+   "private_line_sha256": "7959a191dc2a1b9d938ccaec624d9be8fe8127f97589a8eedb5f76a8817a8dda",
+   "quote_status": "missing_or_insufficient",
+   "ticker": "HFSP",
+   "valid_seconds": null
   }
  ]
 }
