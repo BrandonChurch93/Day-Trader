@@ -1,0 +1,29 @@
+{
+ "card": "practice/traders/E08_taxable_cef_fifth_session_exit.md",
+ "entries": [
+  {
+   "card_sha256": "340e7af559c61e385cdd1d991df9bd746cce242c0d2ea356e24f69ecf3deb6b6",
+   "commit": "5c048ad49210ac1024c87b0efe1ac25cfdc1b079",
+   "engine_sha256": "cbc6c975cee78048bce88e967af61a5b931271c70ee02ebb2d42c2c66558859e",
+   "kind": "header",
+   "logger_sha256": "d4a394f2872e76b82184e55d3ce42158a2e44e05aa1e235a6e0897090fb10755",
+   "made_utc": "2026-12-01T05:52:23Z",
+   "prev": null,
+   "private_line_sha256": "058907e786cd4d84fcd0c3d85b48700539be5f9a3921a159b8f9bcca4d48cc5f"
+  },
+  {
+   "excluded": 7,
+   "exclusions_sha256": "aadb89846c3fab5af2f8381632a5e6b2f9474b764ceec1fb395a5774e02d5f6d",
+   "filing_url": "https://www.sec.gov/Archives/edgar/data/1378872/000119312526450665/0001193125-26-450665-index.htm",
+   "form": "N-CSR",
+   "kind": "freeze",
+   "made_utc": "2026-12-01T05:52:23Z",
+   "prev": "3e20da4f226f8d0eef6fc887025c0b712ca867dab3c54a34d816b8728a825664",
+   "private_line_sha256": "08744675760d02f4cfa187c81391e092df9d963cfd7dfa681e6a3f055743205c",
+   "public_date": "2026-11-06",
+   "report_period": "2026-08-31",
+   "roster_count": 101,
+   "roster_sha256": "9c199a166f175af5505252e3210b51386b318da922ed9d60e7abcdbf142cd3a0"
+  }
+ ]
+}
