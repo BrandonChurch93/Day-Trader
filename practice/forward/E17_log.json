@@ -27,19 +27,19 @@
     },
     "S": {
       "closed_by_line": {
-        "random": 10,
-        "scout_second": 8,
-        "scout_small": 10
+        "random": 11,
+        "scout_second": 9,
+        "scout_small": 11
       },
       "closed_pairs": {
-        "scout_second-random": 10,
-        "scout_small-random": 10
+        "scout_second-random": 11,
+        "scout_small-random": 11
       },
       "entries_by_line_and_status": {
-        "random:ok": 16,
-        "scout_second:ok": 10,
+        "random:ok": 17,
+        "scout_second:ok": 11,
         "scout_second:pass": 6,
-        "scout_small:ok": 16
+        "scout_small:ok": 17
       },
       "judging_count": 240,
       "open_by_line": {
@@ -47,7 +47,7 @@
         "scout_second": 2,
         "scout_small": 6
       },
-      "signals": 16,
+      "signals": 17,
       "void_filters": 0
     },
     "W": {
@@ -76,17 +76,17 @@
     "limit": 5,
     "of": 20
   },
-  "scout_calls": 33,
+  "scout_calls": 35,
   "scout_error_status": {},
   "scout_ignored_replies": 0,
   "scout_no_runner": 0,
   "scout_status": {
-    "ok": 33
+    "ok": 35
   },
   "status": "STARTED",
   "stop": null,
   "void_reasons": {},
   "wake_counts": {
-    "wake": 63
+    "wake": 67
   }
 }
