@@ -1,6 +1,6 @@
 # 44. Replay 11: an AI reads each earnings release and says buy or skip
 
-Status: research result, pretend trades on past prices. Built by `research_rig/report_11.py` from `research_rig/results_11_design.json`. The plan, fixed before any reader ran, is `research_rig/PREREG_11_earnings_release_reader.md`. Design sample scored 2026-11-25 18:11 UTC. The held-back half is not scored yet, so there is no verdict yet.
+Status: research result, pretend trades on past prices. Built by `research_rig/report_11.py` from `research_rig/results_11_design.json` and `research_rig/results_11_heldback.json`. The plan, fixed before any reader ran, is `research_rig/PREREG_11_earnings_release_reader.md`. Design sample scored 2026-11-25 18:11 UTC. Held-back half scored 2026-12-01 02:05 UTC.
 
 ## What was tested
 
@@ -67,9 +67,46 @@ Buys less (a) at H5 with costs at 0 times: +0.97%, 0.5 times: +0.97%, 2 times: +
 - This sample was used to choose among six set-ups. The best of six looks better than it is. The plan says so, and that is why this half is not the judge.
 - 450 releases from April to July 2026 are one earnings season and a half. Releases cluster in the same weeks and share the market's move.
 
-## What is still to come
+## The held-back half (the judge)
 
-- The chosen set-up reads the held-back half, 2,146 releases, the later part of the window that ends 2026-11-20. Its answers are hashed and pushed before any held-back price is read.
-- The last held-back exits fall five trading days after the last release, so some of those prices do not exist yet. The held-back half is scored once, after those days have traded and the prices are collected again.
-- Pass mark, fixed in the plan: at H5, the buys beat buying every release and the 95th percentile of random picks, with at least 100 buys. A pass means worth trying on the practice desk with pretend money. It does not mean it makes money.
+MEASURED. 2,146 releases, read once by Claude Sonnet 5.5 alone, scored once on 2026-12-01 02:05 UTC. Did not pass.
+
+- Pass mark, fixed in the plan: at H5, the buys beat buying every release (a) and the 95th percentile of random picks (b), with at least 100 buys.
+- At H5 the reader bought 1,023 releases. Mean after costs +0.82%. Buying every release +0.58%. 95th percentile of random picks +0.88%. The buys beat 89.8% of random draws.
+- The buys beat (a) but not (b). By the plan that is a fail: the gap over buying everything is within what picking at random gives.
+
+### Hold H1
+
+| Set-up | Buys | Share bought | Mean of buys after costs | Mean of every release (a) | Buys less (a) | 95th percentile of random picks (b) | Random draws beaten | Buys less SPY | Above both marks |
+|---|---|---|---|---|---|---|---|---|---|
+| Claude Sonnet 5.5 alone | 1023 | 47.7% | -0.30% | -0.25% | -0.06% | -0.05% | 32.1% | +0.04% | no |
+| Plain rule, no reading: opened up at least 2.0% | 718 | 33.5% | -0.48% | -0.25% | -0.23% | +0.03% | 7.5% | -0.13% | no |
+
+### Hold H5 (main)
+
+| Set-up | Buys | Share bought | Mean of buys after costs | Mean of every release (a) | Buys less (a) | 95th percentile of random picks (b) | Random draws beaten | Buys less SPY | Above both marks |
+|---|---|---|---|---|---|---|---|---|---|
+| Claude Sonnet 5.5 alone | 1023 | 47.7% | +0.82% | +0.58% | +0.24% | +0.88% | 89.8% | +1.00% | no |
+| Plain rule, no reading: opened up at least 2.0% | 718 | 33.5% | +0.74% | +0.58% | +0.16% | +1.01% | 73.3% | +0.91% | no |
+
+### The chosen set-up at H5, by list (reported, not judged)
+
+| List | Buys | Mean of buys after costs | Mean of every release (a) | Buys less (a) | Random draws beaten | Buys less SPY |
+|---|---|---|---|---|---|---|
+| S&P 500 | 384 | +1.26% | +1.68% | -0.42% | 3.2% | +1.58% |
+| S&P MidCap 400 | 276 | +0.80% | +0.58% | +0.22% | 74.7% | +0.93% |
+| S&P SmallCap 600 | 363 | +0.38% | -0.28% | +0.65% | 94.8% | +0.43% |
+
+### Side figures (reported, not judged)
+
+- Buys less (a) at H5 with costs at 0 times: +0.23%, 0.5 times: +0.23%, 2 times: +0.26%.
+- With the scores as the reader gave them, before the answers that showed it remembered the move were set to zero (5 events): 1,025 buys, buys less (a) +0.24%.
+- Trades sold at a last price because the stock stopped trading: 0 among the reader's buys, 1 among the plain rule's.
+
+## What the held-back half shows
+
+- The design sample's edge shrank. Buys less (a) at H5 was +0.97% on the 450 design releases and +0.24% on the 2,146 held-back releases. The design figure was the best of six set-ups on a small sample, and the plan warned it would look better than it is.
+- The plain rule with no reading had buys less (a) of +0.16% at H5 and beat 73.3% of random draws. It did not meet the marks either.
+- At H1 the reader's buys did worse than buying every release (-0.06%).
+- The held-back half is scored once. It is not rerun with another reader, hold or cost.
 

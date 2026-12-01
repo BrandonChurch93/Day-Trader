@@ -1,17 +1,17 @@
 # 140. False-pass audit: how many of our 4 passes could be luck
 
-Written 2026-11-27 01:08 UTC by `research_rig/build_doc140_false_pass_audit.py`, which reads every figure below from repo files. No scorer was run, no price or result file off the repo was opened, and no return was computed.
+Written 2026-12-01 02:09 UTC by `research_rig/build_doc140_false_pass_audit.py`, which reads every figure below from repo files. No scorer was run, no price or result file off the repo was opened, and no return was computed.
 
 Labels: MEASURED means a no-edge pass rate counted on made-up data and recorded in a plan file or audit record. MEASURED, one mark means only one of the marks was counted that way, so the all-mark rate is lower. NOMINAL means no rate was measured; the figure is the textbook tail of the plan's mark (a one-sided normal tail for a t of 2, or a percentile tail), worked out here, not measured. STATED means taken from a plan or results page as written. INFERENCE means a reading of the evidence. UNKNOWN means not on the repo.
 
 ## Headline
 
-- Expected passes by luck across all 46 scored tests: low 0.72, high 4.21. Counted passes: 4.
-- About half of the high figure comes from the 9 AI time-machine tests (0.32 to 2.03). Their marks were loose (a model above the 80th or 90th percentile of its own twins), but a clearing there is reported as shown, never as a counted pass, so they cannot explain the 4 counted passes.
+- Expected passes by luck across all 46 scored tests: low 0.72, high 4.26. Counted passes: 4.
+- About half of the high figure comes from the 9 AI time-machine tests (0.33 to 2.08). Their marks were loose (a model above the 80th or 90th percentile of its own twins), but a clearing there is reported as shown, never as a counted pass, so they cannot explain the 4 counted passes.
 - Expected luck passes in the 36 trading tests that could give a counted pass: low 0.40, high 2.17. The 4 seen is 1.8 to 10.1 times what luck alone gives.
 - Chance of 4 or more passes by luck alone in those 36: 0.05% on the low figures, 16.47% on the high figures (independent tests assumed; the month-end tests share windows).
-- Rates: 15 tests have a measured all-mark no-edge rate, 8 have one measured mark only, 20 have no measured rate (UNKNOWN) and are bracketed by the nominal tail of their own t or percentile mark as the high and a stated low of 0.005 per test, and 3 could not pass at all (design only, inconclusive by design, a cost gate).
-- Ideas closed before any return on count, power, cost, coverage, validation or feasibility: 39 (8 on count, 14 on power). They had no chance to pass by luck, so they add nothing to the luck figure.
+- Rates: 15 tests have a measured all-mark no-edge rate, 8 have one measured mark only, 21 have no measured rate (UNKNOWN) and are bracketed by the nominal tail of their own t or percentile mark as the high and a stated low of 0.005 per test, and 2 could not pass at all (inconclusive by design, a cost gate).
+- Ideas closed before any return on count, power, cost, coverage, validation or feasibility: 41 (10 on count, 14 on power). They had no chance to pass by luck, so they add nothing to the luck figure.
 
 ## Assumptions, stated
 
@@ -32,7 +32,7 @@ Labels: MEASURED means a no-edge pass rate counted on made-up data and recorded 
 | 6 | Replay 06 | momentum | Failed (0/6 pass; best 1/5 marks) | MEASURED, one mark | 0.50% | 4.50% | `docs/research/16_rig_audit.md`: deflated Sharpe mark (0.95) passed 4.5% of no-edge samples; overfitting mark let 8% through; plan `research_rig/PREREG_06_fund_trend_paid_data.md` | measured for one mark of five; all marks together is lower and was not measured |
 | 7 | Replay 07 | chart pattern | Failed (0/8 SPY, 0/8 QQQ pass) | MEASURED, one mark | 0.50% | 4.50% | `docs/research/16_rig_audit.md`: deflated Sharpe mark (0.95) passed 4.5% of no-edge samples; overfitting mark let 8% through; plan `research_rig/PREREG_07_intraday_spy_qqq.md` | measured for one mark of five; all marks together is lower and was not measured |
 | 8 | Replay 09 | momentum | Failed (0/7 pass at 35 bps/side) | MEASURED, one mark | 0.50% | 4.50% | `docs/research/16_rig_audit.md`: deflated Sharpe mark (0.95) passed 4.5% of no-edge samples; overfitting mark let 8% through; plan `research_rig/PREREG_09_crypto_methods.md` | measured for one mark of five; all marks together is lower and was not measured |
-| 9 | Replay 11 (design) | AI discretionary | Design only (held-back 2,146 open) | STATED | 0.00% | 0.00% | `docs/research/44_replay_11_earnings_reader.md`: design half only | held-back half not run, so no verdict and no pass by luck was possible |
+| 9 | Replay 11 | AI discretionary | Fail (held-back half, scored once 2026-12-01) | NOMINAL | 0.50% | 5.00% | `research_rig/PREREG_11_earnings_release_reader.md`: buys above the 95th percentile of random picks from the same releases | percentile tail of the random-picks mark on the held-back half, scored once; not measured; the high is the tail of that mark alone |
 | 10 | Replay 12 | copy-trading | Failed (2/5 marks on held-back) | MEASURED, one mark | 0.50% | 8.04% | `research_rig/noedge_12.json`: holds.63.pass_rate_blocks = 0.066 (66 of 1000), the chosen 63-day hold | measured for the bootstrap mark only; all five marks together is lower |
 | 11 | Replay 13 Rule A | momentum | Relative marks met, not counted pass | NOMINAL | 0.50% | 1.29% | `config/thresholds.yaml` replay_13_plan: above the 75th percentile of random in at least 5 of 7 years | binomial tail of the random-percentile mark alone with independent years; not measured |
 | 12 | Replay 13 Rule B | chart pattern | Failed (not paid, 0/7 vs random) | NOMINAL | 0.50% | 1.29% | `config/thresholds.yaml` replay_13_plan: above the 75th percentile of random in at least 5 of 7 years | binomial tail of the random-percentile mark alone with independent years; not measured |
@@ -70,7 +70,7 @@ Labels: MEASURED means a no-edge pass rate counted on made-up data and recorded 
 | 44 | Replay 65 | forced flow | Did not pass (3 of 5 marks) | NOMINAL | 0.50% | 2.28% | `research_rig/PREREG_65_stock_bond_rebalance_spread.md`: clustered t mark at 2 | `research_rig/POWER_65.json` has no zero-edge row (lowest Sharpe 0.3), so no measured rate; one-sided normal tail of the t mark alone; not measured; the other marks can only lower it, fat tails or overlap can raise it |
 | 45 | Plan 75 | momentum | Passed (4 of 4 marks) | MEASURED | 3.25% | 7.47% | `docs/research/181_plan_75_heldback_result.md`: 13 of 400 with no drift, 21 of 400 with 15% yearly drift | high is the one-sided 95% upper limit on the drift count; the edge model and coverage in those worlds are the auditor's assumptions |
 | 46 | Plan 76 | chart pattern | Did not pass (3 of 4 marks) | MEASURED | 0.00% | 0.46% | `research_rig/PREREG_76_washout_rebound.md`: invented-data power table, 5% arm, no edge, main cost: 0.20% at 64 trades, 0.05% at 96 trades, 0.00% at 144 trades, 2,000 worlds each | made-up returns; low is the 144-trade row, high the one-sided 95% upper limit on the 64-trade row; the run had 83 trades |
-| | Total, all 46 | | | | 0.72 | 4.21 | | |
+| | Total, all 46 | | | | 0.72 | 4.26 | | |
 | | Total, 36 trading tests that could give a counted pass | | | | 0.40 | 2.17 | | |
 
 Results are copied from `docs/research/95_where_we_stand_after_32_tests.md`. Results pages are those cited there.
@@ -79,7 +79,7 @@ Results are copied from `docs/research/95_where_we_stand_after_32_tests.md`. Res
 
 - MEASURED and NOMINAL together: luck alone would give about 0.40 to 2.17 counted passes, compared with 4 observed.
 - INFERENCE: on the high figures 4 or more by luck happens 16.47% of the time if tests are independent. That is not the probability any specific pass was luck.
-- 3 other results met their own marks and were not counted: Replay 13 Rule A (Relative marks met, not counted pass); TM06-P six models (Shown by its marks, not counted pass); TM06-P-g / TM06-R (Mixed / did not repeat). Counting those too, 7 of 46 cleared, against 0.72 to 4.21 expected by luck.
+- 3 other results met their own marks and were not counted: Replay 13 Rule A (Relative marks met, not counted pass); TM06-P six models (Shown by its marks, not counted pass); TM06-P-g / TM06-R (Mixed / did not repeat). Counting those too, 7 of 46 cleared, against 0.72 to 4.26 expected by luck.
 
 ## The 4 counted passes
 
@@ -100,7 +100,7 @@ Results are copied from `docs/research/95_where_we_stand_after_32_tests.md`. Res
 
 - Relatives that did not pass (MEASURED): Replay 31: Failed (2/10 marks); Replay 33: Failed (3/11 marks, placement only); Replay 41: Failed (4/8 marks); Replay 52: Did not pass (0 of 6 marks); Replay 65: Did not pass (3 of 5 marks). Measurement 34 (TMF, UBT) used the same windows and is not new evidence; Replay 26 (2002 to 2015) was blocked at input validation and never scored. So 1 of 6 scored month-end and bond-flow tests passed.
 - Overlap with the source sample (STATED, `docs/research/74_round_10_forced_flow_ideas.md`): Hartley and Schwarz cover 1990 to 2018 Treasuries, so 2016 to 2018 of the 2016 to 2026 window overlap; the rest does not.
-- Forward log (STATED, `practice/traders/E01_tlt_month_end_close.md`): E01 records the same window each month from December 2026. MEASURED: no E01 record yet (forward logs on the repo: E07_log.json, E09_log.json, E10_log.json, E11_log.json, E12_log.json, E13_log.json, M132_log.json, M133_log.json).
+- Forward log (STATED, `practice/traders/E01_tlt_month_end_close.md`): E01 records the same window each month from December 2026. MEASURED: no E01 record yet (forward logs on the repo: E07_log.json, E09_log.json, E10_log.json, E11_log.json, E12_log.json, E13_log.json, E14_log.json, E15_log.json, E16_log.json, E17_log.json, M132_log.json, M133_log.json, M134_log.json).
 - Trust today: a modest pass with no measured null, sitting among 5 failed relatives, so treat it as a lead that E01 must confirm, not as a found edge.
 
 ### Replay 48, muni closed-end fund losers into January
@@ -148,10 +148,10 @@ Results are copied from `docs/research/95_where_we_stand_after_32_tests.md`. Res
 
 ## Ideas closed before a return
 
-MEASURED from `research_rig/TRIAL_LEDGER.md` and the Done section of `docs/QUEUE.md`, one count per idea (queue rows already in the ledger are not counted twice): 39 ideas closed before any return was computed.
+MEASURED from `research_rig/TRIAL_LEDGER.md` and the Done section of `docs/QUEUE.md`, one count per idea (queue rows already in the ledger are not counted twice): 41 ideas closed before any return was computed.
 
 - cost: 1
-- count: 8
+- count: 10
 - coverage: 3
 - feasibility: 4
 - other, before prices: 6
@@ -180,6 +180,8 @@ MEASURED from `research_rig/TRIAL_LEDGER.md` and the Done section of `docs/QUEUE
 - ledger 214: none yet (screen first; a plan only if it clears), closed on other, before prices
 - ledger 215: none yet (screen first; plans only if a row clears), closed on other, before prices
 - ledger 216: none yet (screen first; a plan only if it clears), closed on other, before prices
+- queue 126: Swing card A: leading stock near its high with dated earnings, breakou, closed on count
+- queue 127: Swing card B: the two Cameron Fous daily patterns stated well enough t, closed on count
 - queue 118: Buy large stocks that fell hardest in the three days before a schedule, closed on power
 - queue 48: Plan 28, US-reachable Upbit listing short version: data scouting compl, closed on other, before prices
 - queue 59: Plan 42, marketed non-overnight seasoned equity offerings, closed on feasibility

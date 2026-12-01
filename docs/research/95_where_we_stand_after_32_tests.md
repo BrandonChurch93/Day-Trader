@@ -16,7 +16,7 @@ MEASURED: Forty-six scored tests (trading replays, AI time-machine evaluations, 
 | 6 | Replay 06 | Slow trend on nine tradable ETFs | momentum | Yes | Failed (0/6 pass; best 1/5 marks) | Best G5 +15.4%/yr vs SPY +18.9%/yr on held-back 2023 to 2026 (`docs/research/35_replay_06_fund_trend.md`) |
 | 7 | Replay 07 | Intraday one-minute rules SPY, QQQ | chart pattern | Yes | Failed (0/8 SPY, 0/8 QQQ pass) | Highest break-even cost 1.8 bps RT (N2 on QQQ) (`docs/research/27_replay_07_intraday_spy_qqq.md`) |
 | 8 | Replay 09 | Seven crypto rules at Alpaca cost | momentum | Yes | Failed (0/7 pass at 35 bps/side) | Best CAP +2.1% vs BTC +1.7% on held-back Jul to Nov 2026 (`docs/research/28_replay_09_crypto_methods.md`) |
-| 9 | Replay 11 (design) | AI reads quarterly earnings press releases | AI discretionary | Yes | Design only (held-back 2,146 open) | Sonnet 5.5 H5 +0.97%/trade over all releases, -0.58% vs SPY (`docs/research/44_replay_11_earnings_reader.md`) |
+| 9 | Replay 11 | AI reads quarterly earnings press releases | AI discretionary | Yes | Fail (held-back half, scored once 2026-12-01) | At H5 the buys beat buying every release but not the 95th percentile of random picks (`docs/research/44_replay_11_earnings_reader.md`) |
 | 10 | Replay 12 | Copy Congress disclosed stock purchases | copy-trading | Yes | Failed (2/5 marks on held-back) | 1.99x vs SPY 2.06x (-1.0%/yr behind SPY) on 543 buys (`docs/STATUS.md`, `research_rig/TRIAL_LEDGER.md`) |
 | 11 | Replay 13 Rule A | Weekly hold five hottest large coins | momentum | Yes | Relative marks met, not counted pass | Met 3/3 relative marks vs all coins, yet lost -71.6% (2022), -66.0% (2025), -75.6% (2026) (`docs/research/54_replay_13_year_or_method.md`) |
 | 12 | Replay 13 Rule B | Buy 5% dip on hot coins | chart pattern | Yes | Failed (not paid, 0/7 vs random) | Lost 6 of 7 years; 2021 worst at -78.7%, 2025 -65.3%, 2026 -56.7% (`docs/research/54_replay_13_year_or_method.md`) |
@@ -62,7 +62,7 @@ MEASURED from the 46 scored tests in Section 1:
 | Family | Tested | Counted passes | Notes |
 |---|---:|---:|---|
 | momentum | 10 | 1 | Plan 75 is a thin pass: all the gain came in 2024 and the result went negative at 145 bp a side. STATED limits: Binance USDT bars stood in for a US venue, and the coins were picked with hindsight. Replay 13 Rule A is not a counted pass; Replay 22 could not be told apart from random entries |
-| AI discretionary | 9 | 0 | TM06 picker met its marks on months that may lie inside the models' memory and is not a counted pass; Replay 11 held-back (2,146 releases) is still open; TM02 met its headlines-help sub-mark only |
+| AI discretionary | 9 | 0 | TM06 picker met its marks on months that may lie inside the models' memory and is not a counted pass; Replay 11's held-back half did not pass; TM02 met its headlines-help sub-mark only |
 | forced flow | 10 | 2 | Replay 25 passed (9/9 marks) and Replay 48 passed (7 of 7 marks); both US $500 reachable. Replays 52, 53 and 65 did not pass; Replay 65 (daily stock-bond rebalancing) had a positive mean that sat in March 2020 |
 | chart pattern | 6 | 0 | All six failed, including Measurement 15 fill gate. Plan 76 (buy after a one-hour fall) met all marks only at 15 bp a side and earns forward card E14, not a counted pass |
 | carry | 2 | 0 | Both cross-coin and same-coin funding carry failed after costs |
@@ -104,7 +104,7 @@ Dollar size of Replay 20 (Upbit listing short, NOT US-executable, unlevered Bina
 ## 4. What Is Still Open and What Each Must Show
 
 - TM07, AI desk with scouts versus the same AI alone: STATED, registration being finished. Over 20 paired weeks each claim needs one-sided t of at least 2.43, at least 12 winning weeks and a positive mean without its best week; no early screen decides whether the rest runs (draft `bfc9dcc:timemachine/TM07_REGISTRATION.md` and row 198 of `bfc9dcc:research_rig/TRIAL_LEDGER.md`).
-- Plan 11, held-back earnings reader: STATED, score once after the last five-session exits have traded; exact date UNKNOWN. The chosen reader must make at least 100 buys and beat both buying all releases and the 95th percentile of random picks after costs (`research_rig/PREREG_11_earnings_release_reader.md`, queue 9b in `docs/QUEUE.md`).
+- Plan 11, held-back earnings reader: MEASURED, scored once on 2026-12-01 02:05 UTC and did not pass. The chosen reader had to make at least 100 buys and beat both buying all releases and the 95th percentile of random picks after costs; it beat the first and not the second (`docs/research/44_replay_11_earnings_reader.md`).
 - Plan 26, early TLT month-end check: STATED, the attempt stopped at input validation without a score; a retry needs an independent source that clears the frozen check ([Replay 26 record](73_replay_26_blocked_at_source_check.md)). The frozen plan required at least 100 windows, show positive net results across years and without the best windows or any one year, and show a statistically positive inside-versus-outside window gap (`research_rig/PREREG_26_treasury_month_end_early.md`).
 - E01, TLT month-end forward log: STATED, must average above zero net after 12 on-time monthly records (`practice/traders/E01_tlt_month_end_close.md`, ledger 165).
 - E02, IWM pre-holiday forward watch: STATED, record on-time pretend net results for the full-closure rule; the card gives no new pass mark (`practice/traders/E02_iwm_pre_holiday.md`).
@@ -156,7 +156,7 @@ What the original 32 tests said, in plain words:
 Where I saw a real chance at the original review, in the order I would spend effort:
 
 - Trades that are too small for big money. Replay 21 (odd-lot tenders) was the cleanest case and it has now run. MEASURED: 14 trades from 106 eligible filings, +11.80% mean net, t 1.688, under the floor of 30 trades, so it did not pass. The gain per trade is large but there are too few offers a year to prove it or to live on it.
-- Single-stock events with a public timestamp. This family is now mostly spent. Insider cluster buys closed twice without a score (Plan 36 on data coverage, Plan 56 on power). Special dividends were scored twice on the same events: Replay 60 (20-session hold) met 6 of 7 marks but half its gain was the market, and Replay 62 (one-session ex-day trade) met 1 of 5. I do not count the Replay 11 design sample as support: it made +0.97% a trade but trailed SPY by 0.58%. Its held-back score is still open.
+- Single-stock events with a public timestamp. This family is now mostly spent. Insider cluster buys closed twice without a score (Plan 36 on data coverage, Plan 56 on power). Special dividends were scored twice on the same events: Replay 60 (20-session hold) met 6 of 7 marks but half its gain was the market, and Replay 62 (one-session ex-day trade) met 1 of 5. I do not count the Replay 11 design sample as support: it made +0.97% a trade but trailed SPY by 0.58%. Its held-back half has since been scored and did not pass.
 - Small coins, the owner's own ground. This is where moves are large enough to matter on $500. The honest state is mixed. The only coin rule that passed was a short (Replay 20), and a US account cannot place it. The long-only hot-coin rule lost 66% to 76% in each of 2022, 2025 and 2026 (Replay 13 Rule A). Past event lists from the exchanges could not be collected (rows 79 and 80). So the coin work now runs forward: the unlock logger, the Upbit watcher, the order-book sampler, and the desk test TM07.
 - The desk design the owner described (cheap scouts, one senior model, standing orders). It has not been tested. TM07 is the test. Six finished AI tests failed, so I expect a hard fight, and I want to see it measured before saying more.
 
@@ -165,7 +165,7 @@ What I thought was not worth more trials at the original review:
 - More chart and momentum rules, on any market.
 - More calendar windows on broad US funds. Replay 25 stays as a forward log (E01), not as a growth plan.
 - Carry at US retail fees (Replays 18 and 24).
-- A lone AI trading from prices and headlines. The remaining AI cases are TM06 (six models), Replay 11 held-back, and TM07.
+- A lone AI trading from prices and headlines. The remaining AI cases are TM06 (six models) and TM07; Replay 11's held-back half did not pass.
 
 The limit that matters most:
 

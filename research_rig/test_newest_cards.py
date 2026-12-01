@@ -150,7 +150,7 @@ def test_stopped_cards_refuse_when_the_queue_no_longer_says_stopped(monkeypatch)
 def test_running_now_strip(monkeypatch):
     rows = NC.running_now()
     assert rows and all(len(r) == 3 and r[1].endswith((".", ".)")) for r in rows)
-    assert ["9b", "The earnings release reader.", None] in rows
+    assert "9b" not in {r[0] for r in rows}   # Plan 11 moved to Done on 2026-12-01 after its held-back run
     state = {r[0]: r[2] for r in rows}
     assert all(state[n] == "Stopped 2026-11-26 4:47 PM MT on data terms" for n in ("114", "131", "132", "133"))
     assert state["135"] == "Running since 2026-11-26 5:39 PM MT" and state["136"] == "Stopped 2026-11-27 5:00 PM MT"

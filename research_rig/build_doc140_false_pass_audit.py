@@ -179,8 +179,11 @@ def spec(n):
     if n == 8:
         return dsr("research_rig/PREREG_09_crypto_methods.md")
     if n == 9:
-        return dict(label="STATED", low=0.0, high=0.0, src="`docs/research/44_replay_11_earnings_reader.md`: design half only",
-                    note="held-back half not run, so no verdict and no pass by luck was possible")
+        pct = float(find("research_rig/PREREG_11_earnings_release_reader.md", r"higher than the (\d+)th percentile of \(b\)"))
+        hi = 1 - pct / 100
+        return dict(label="NOMINAL", low=min(LOW_ASSUME, hi), high=hi,
+                    src=f"`research_rig/PREREG_11_earnings_release_reader.md`: buys above the {pct:g}th percentile of random picks from the same releases",
+                    note="percentile tail of the random-picks mark on the held-back half, scored once; not measured; the high is the tail of that mark alone")
     if n == 10:
         ne = jload("research_rig/noedge_12.json")
         hold = find("docs/research/47_replay_12_congress_followers.md", r"Chosen by the fixed rule[^.]*?hold (\d+) trading days")
@@ -485,7 +488,7 @@ def main():
     w(f"- About half of the high figure comes from the {len(ai)} AI time-machine tests ({lo_ai:.2f} to {hi_ai:.2f}). Their marks were loose (a model above the 80th or 90th percentile of its own twins), but a clearing there is reported as shown, never as a counted pass, so they cannot explain the {n_pass} counted passes.")
     w(f"- Expected luck passes in the {len(counted_pool)} trading tests that could give a counted pass: low {lo_c:.2f}, high {hi_c:.2f}. The {n_pass} seen is {n_pass / hi_c:.1f} to {n_pass / lo_c:.1f} times what luck alone gives.")
     w(f"- Chance of {n_pass} or more passes by luck alone in those {len(counted_pool)}: {pct(tail_lo)} on the low figures, {pct(tail_hi)} on the high figures (independent tests assumed; the month-end tests share windows).")
-    w(f"- Rates: {n_meas} tests have a measured all-mark no-edge rate, {n_one} have one measured mark only, {n_nom} have no measured rate (UNKNOWN) and are bracketed by the nominal tail of their own t or percentile mark as the high and a stated low of {LOW_ASSUME} per test, and {n_stated0} could not pass at all (design only, inconclusive by design, a cost gate).")
+    w(f"- Rates: {n_meas} tests have a measured all-mark no-edge rate, {n_one} have one measured mark only, {n_nom} have no measured rate (UNKNOWN) and are bracketed by the nominal tail of their own t or percentile mark as the high and a stated low of {LOW_ASSUME} per test, and {n_stated0} could not pass at all (inconclusive by design, a cost gate).")
     w(f"- Ideas closed before any return on count, power, cost, coverage, validation or feasibility: {len(closed)} ({kinds.get('count', 0)} on count, {kinds.get('power', 0)} on power). They had no chance to pass by luck, so they add nothing to the luck figure.")
     w("")
     w("## Assumptions, stated")

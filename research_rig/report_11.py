@@ -59,11 +59,28 @@ w(f"- A plain rule with no reading at all, buying when the stock opened up at le
 w("- This sample was used to choose among six set-ups. The best of six looks better than it is. The plan says so, and that is why this half is not the judge.")
 w("- 450 releases from April to July 2026 are one earnings season and a half. Releases cluster in the same weeks and share the market's move.\n")
 if H:
+    hs = H.get("chosen_setup", ch); HR = H["results"]; HG = H["gap_yardstick_c"]; m = HR[main]; gm = HG[main]
     w("## The held-back half (the judge)\n")
-    w(f"MEASURED. Read once by {NAMES[H.get('chosen_setup', ch)]}.\n")
+    w(f"MEASURED. {m['events']:,} releases, read once by {NAMES[hs]}, scored once on {H['made_utc']} UTC. " + ("Passed." if H["passes_main_hold"] else "Did not pass.") + "\n")
+    w(f"- Pass mark, fixed in the plan: at {main}, the buys beat buying every release (a) and the 95th percentile of random picks (b), with at least {st['min_buys']} buys.")
+    w(f"- At {main} the reader bought {m['buys']:,} releases. Mean after costs {pc(m['mean'])}. Buying every release {pc(m['mean_all_a'])}. 95th percentile of random picks {pc(m['random_p95_b'])}. The buys beat {sh(m['share_of_draws_beaten'])} of random draws.")
+    w("- " + ("Both marks were met." if H["passes_main_hold"] else ("The buys beat (a) but not (b). " if m["minus_a"] > 0 else "The buys did not beat (a). ") + "By the plan that is a fail: the gap over buying everything is within what picking at random gives.") + "\n")
     for h in holds:
-        r = H["setups"][H.get("chosen_setup", ch)][h] if "setups" in H else H[h]
-        w(f"### Hold {h}" + (" (main)" if h == main else "") + "\n"); w(HEAD); w(row(NAMES[H.get('chosen_setup', ch)], r)); w("")
+        w(f"### Hold {h}" + (" (main)" if h == main else "") + "\n"); w(HEAD); w(row(NAMES[hs], HR[h])); w(row(f"Plain rule, no reading: opened up at least {cfg['replay_11_gap']['min_up_pct']}%", HG[h])); w("")
+    w(f"### The chosen set-up at {main}, by list (reported, not judged)\n")
+    w("| List | Buys | Mean of buys after costs | Mean of every release (a) | Buys less (a) | Random draws beaten | Buys less SPY |\n|---|---|---|---|---|---|---|")
+    for k, r in m["by_list_not_judged"].items(): w(f"| {LN[k]} | {r['buys']} | {pc(r['mean'])} | {pc(r['mean_all_a'])} | {pc(r['minus_a'])} | {sh(r['share_of_draws_beaten'])} | {pc(r['minus_spy'])} |")
+    w("")
+    w("### Side figures (reported, not judged)\n")
+    w(f"- Buys less (a) at {main} with costs at " + ", ".join(f"{k} times: {pc(v)}" for k, v in m["cost_sensitivity"].items()) + ".")
+    w(f"- With the scores as the reader gave them, before the answers that showed it remembered the move were set to zero ({sum(len(v) for v in H['remembered_zeroed_events'].values())} events): {m['scores_as_given_not_judged']['buys']:,} buys, buys less (a) {pc(m['scores_as_given_not_judged']['minus_a'])}.")
+    w(f"- Trades sold at a last price because the stock stopped trading: {m['stopped']} among the reader's buys, {gm['stopped']} among the plain rule's.\n")
+    w("## What the held-back half shows\n")
+    d = D["setups"][ch][main]
+    w(f"- The design sample's edge shrank. Buys less (a) at {main} was {pc(d['minus_a'])} on the {d['events']} design releases and {pc(m['minus_a'])} on the {m['events']:,} held-back releases. The design figure was the best of six set-ups on a small sample, and the plan warned it would look better than it is.")
+    w(f"- The plain rule with no reading had buys less (a) of {pc(gm['minus_a'])} at {main} and beat {sh(gm['share_of_draws_beaten'])} of random draws. It did not meet the marks either.")
+    w(f"- At {holds[0]} the reader's buys did " + ("better" if HR[holds[0]]['minus_a'] > 0 else "worse") + f" than buying every release ({pc(HR[holds[0]]['minus_a'])}).")
+    w("- The held-back half is scored once. It is not rerun with another reader, hold or cost.\n")
 else:
     w("## What is still to come\n")
     ep = os.path.join(os.environ.get("EDGAR_11_READING", "/home/user/workspace/rig/data/edgar_11/reading"), "heldback", ch + ".expected.json")
