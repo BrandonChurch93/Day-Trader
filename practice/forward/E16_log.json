@@ -5,20 +5,20 @@
   "cooldown_void_follow_coin_slots": 0,
   "cooldown_void_wakes": 0,
   "displayed_half_spread": {
-    "median_bp": 9.387397122869556,
-    "n": 4,
-    "p90_bp": 23.001202616148106
+    "median_bp": 5.739977541672905,
+    "n": 12,
+    "p90_bp": 38.78625035956213
   },
-  "follow_observations": 9,
+  "follow_observations": 17,
   "interrupted_wakes": 0,
   "late_wakes": 0,
   "lines": {
     "main": {
       "all_in_cost_by_side": {
         "buy": {
-          "median_bp": 18.010519094443545,
-          "n": 3,
-          "p90_bp": 26.0051291084186
+          "median_bp": 8.378826530611542,
+          "n": 7,
+          "p90_bp": 28.715602300480732
         },
         "sell": {
           "median_bp": null,
@@ -33,20 +33,20 @@
         "minimum_unknown": 0,
         "over_maximum": 0,
         "pair_unavailable": 0,
-        "under_minimum": 0,
+        "under_minimum": 4,
         "unplaceable_after_cash_scaling": 0,
         "void_buy": 0
       },
-      "attempts": 3,
-      "fills": 3,
+      "attempts": 11,
+      "fills": 7,
       "queued_sell_coin_wakes": 0
     },
     "shown": {
       "all_in_cost_by_side": {
         "buy": {
-          "median_bp": 18.010519094442987,
-          "n": 3,
-          "p90_bp": 26.005129108419055
+          "median_bp": 7.7411255371810626,
+          "n": 8,
+          "p90_bp": 28.537647128338953
         },
         "sell": {
           "median_bp": null,
@@ -61,12 +61,12 @@
         "minimum_unknown": 0,
         "over_maximum": 0,
         "pair_unavailable": 0,
-        "under_minimum": 0,
+        "under_minimum": 3,
         "unplaceable_after_cash_scaling": 0,
         "void_buy": 0
       },
-      "attempts": 3,
-      "fills": 3,
+      "attempts": 11,
+      "fills": 8,
       "queued_sell_coin_wakes": 0
     }
   },
@@ -76,5 +76,5 @@
   "roster_count": 20,
   "status": "OBSERVING",
   "unavailable_wakes": 0,
-  "wakes": 2
+  "wakes": 3
 }
