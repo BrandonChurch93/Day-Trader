@@ -1,0 +1,554 @@
+{
+ "made_by": "research_rig/score_11.py --heldback",
+ "made_utc": "2026-12-01 02:05",
+ "chosen_setup": "claude_sonnet_5_5",
+ "answers_hashes": {
+  "phase": "heldback",
+  "made_utc": "2026-11-25 18:20",
+  "instruction_sha256": "9f67db815f2c01d519b88510cad82b1ec129942919456cb7df6b41b1f4201407",
+  "usable_file_sha256": "8cb81857456659e90eee43ffdb7814415eb7eff4c753e7f37947912c0c36be05",
+  "files": {
+   "answers_11_heldback_claude_sonnet_5_5.jsonl": {
+    "sha256": "afdba9549d1c2447ab53c399b7077dcb197362dd5d20c8d2b875587a164a76e6",
+    "answers": 2146,
+    "set_to_zero": 0,
+    "remembered_set_to_zero": 5,
+    "short_reason": 0
+   }
+  }
+ },
+ "remembered_set_to_zero": {
+  "answers_11_heldback_claude_sonnet_5_5.jsonl": 5
+ },
+ "remembered_zeroed_events": {
+  "claude_sonnet_5_5": [
+   "2b8bbb04d0a5",
+   "504eab92c4ab",
+   "5918a8e39fd2",
+   "9243b8210702",
+   "ca299f01061c"
+  ]
+ },
+ "prices_read": {
+  "files": 1448,
+  "sha256": "4a3660ba7e49cbe8c55fc2907a33cef3feb9819d288855d8b2ec40a1c62e2311"
+ },
+ "results": {
+  "H1": {
+   "buys": 1023,
+   "events": 2146,
+   "buy_share": 0.4767,
+   "mean": -0.0030434795646197815,
+   "mean_all_a": -0.0024638604004654815,
+   "minus_a": -0.0005796191641542999,
+   "random_p95_b": -0.0004594791354044963,
+   "share_of_draws_beaten": 0.321,
+   "minus_spy": 0.00039078276524978037,
+   "stopped": 0,
+   "overnight_flagged": 0,
+   "without_overnight_flagged_not_judged": {
+    "buys": 1023,
+    "events": 2146,
+    "mean": -0.0030434795646197815,
+    "mean_all_a": -0.0024638604004654815,
+    "minus_a": -0.0005796191641542999,
+    "random_p95_b": -0.0004594791354044963
+   },
+   "without_stopped_not_judged": {
+    "buys": 1023,
+    "events": 2146,
+    "mean": -0.0030434795646197815,
+    "mean_all_a": -0.0024638604004654815,
+    "minus_a": -0.0005796191641542999,
+    "random_p95_b": -0.0004594791354044963
+   },
+   "overnight_flagged_trades": {},
+   "pass": false,
+   "too_few_to_judge": false,
+   "by_list_not_judged": {
+    "500": {
+     "buys": 384,
+     "events": 687,
+     "buy_share": 0.559,
+     "mean": 0.0009552034550287892,
+     "mean_all_a": 0.003922877110857121,
+     "minus_a": -0.002967673655828332,
+     "random_p95_b": 0.006433816222856808,
+     "share_of_draws_beaten": 0.024,
+     "minus_spy": 0.0034698443754153387,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 384,
+      "events": 687,
+      "mean": 0.0009552034550287892,
+      "mean_all_a": 0.003922877110857121,
+      "minus_a": -0.002967673655828332,
+      "random_p95_b": 0.006433816222856808
+     },
+     "without_stopped_not_judged": {
+      "buys": 384,
+      "events": 687,
+      "mean": 0.0009552034550287892,
+      "mean_all_a": 0.003922877110857121,
+      "minus_a": -0.002967673655828332,
+      "random_p95_b": 0.006433816222856808
+     },
+     "overnight_flagged_trades": {}
+    },
+    "400": {
+     "buys": 276,
+     "events": 582,
+     "buy_share": 0.4742,
+     "mean": -0.0029948380914653653,
+     "mean_all_a": -0.001513952313797909,
+     "minus_a": -0.0014808857776674564,
+     "random_p95_b": 0.0020427277055293084,
+     "share_of_draws_beaten": 0.252,
+     "minus_spy": 0.00016579550085274653,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 276,
+      "events": 582,
+      "mean": -0.0029948380914653653,
+      "mean_all_a": -0.001513952313797909,
+      "minus_a": -0.0014808857776674564,
+      "random_p95_b": 0.0020427277055293084
+     },
+     "without_stopped_not_judged": {
+      "buys": 276,
+      "events": 582,
+      "mean": -0.0029948380914653653,
+      "mean_all_a": -0.001513952313797909,
+      "minus_a": -0.0014808857776674564,
+      "random_p95_b": 0.0020427277055293084
+     },
+     "overnight_flagged_trades": {}
+    },
+    "600": {
+     "buys": 363,
+     "events": 877,
+     "buy_share": 0.4139,
+     "mean": -0.00731047495342328,
+     "mean_all_a": -0.008097309860806593,
+     "minus_a": 0.0007868349073833127,
+     "random_p95_b": -0.0038479602586183174,
+     "share_of_draws_beaten": 0.615,
+     "minus_spy": -0.002695341679185462,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 363,
+      "events": 877,
+      "mean": -0.00731047495342328,
+      "mean_all_a": -0.008097309860806593,
+      "minus_a": 0.0007868349073833127,
+      "random_p95_b": -0.0038479602586183174
+     },
+     "without_stopped_not_judged": {
+      "buys": 363,
+      "events": 877,
+      "mean": -0.00731047495342328,
+      "mean_all_a": -0.008097309860806593,
+      "minus_a": 0.0007868349073833127,
+      "random_p95_b": -0.0038479602586183174
+     },
+     "overnight_flagged_trades": {}
+    }
+   },
+   "scores_as_given_not_judged": {
+    "buys": 1025,
+    "mean": -0.003077977088601459,
+    "minus_a": -0.0006141166881359775
+   },
+   "cost_sensitivity": {
+    "0": -0.0007417464293734881,
+    "0.5": -0.0006605823543326286,
+    "2": -0.0004182929264572562
+   }
+  },
+  "H5": {
+   "buys": 1023,
+   "events": 2146,
+   "buy_share": 0.4767,
+   "mean": 0.00824519591183809,
+   "mean_all_a": 0.005828352391128454,
+   "minus_a": 0.002416843520709636,
+   "random_p95_b": 0.008792041987769757,
+   "share_of_draws_beaten": 0.898,
+   "minus_spy": 0.00998948004465038,
+   "stopped": 0,
+   "overnight_flagged": 0,
+   "without_overnight_flagged_not_judged": {
+    "buys": 1023,
+    "events": 2146,
+    "mean": 0.00824519591183809,
+    "mean_all_a": 0.005828352391128454,
+    "minus_a": 0.002416843520709636,
+    "random_p95_b": 0.008792041987769757
+   },
+   "without_stopped_not_judged": {
+    "buys": 1023,
+    "events": 2145,
+    "mean": 0.00824519591183809,
+    "mean_all_a": 0.005847378433616452,
+    "minus_a": 0.0023978174782216376,
+    "random_p95_b": 0.008764218922074808
+   },
+   "overnight_flagged_trades": {},
+   "pass": false,
+   "too_few_to_judge": false,
+   "by_list_not_judged": {
+    "500": {
+     "buys": 384,
+     "events": 687,
+     "buy_share": 0.559,
+     "mean": 0.0126408439147994,
+     "mean_all_a": 0.016792638709405616,
+     "minus_a": -0.004151794794606216,
+     "random_p95_b": 0.02049952870300267,
+     "share_of_draws_beaten": 0.032,
+     "minus_spy": 0.015834684952799303,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 384,
+      "events": 687,
+      "mean": 0.0126408439147994,
+      "mean_all_a": 0.016792638709405616,
+      "minus_a": -0.004151794794606216,
+      "random_p95_b": 0.02049952870300267
+     },
+     "without_stopped_not_judged": {
+      "buys": 384,
+      "events": 686,
+      "mean": 0.0126408439147994,
+      "mean_all_a": 0.016868112685287588,
+      "minus_a": -0.004227268770488188,
+      "random_p95_b": 0.020678358927373474
+     },
+     "overnight_flagged_trades": {}
+    },
+    "400": {
+     "buys": 276,
+     "events": 582,
+     "buy_share": 0.4742,
+     "mean": 0.007985553283142089,
+     "mean_all_a": 0.005820723146343945,
+     "minus_a": 0.0021648301367981444,
+     "random_p95_b": 0.010799315291686163,
+     "share_of_draws_beaten": 0.747,
+     "minus_spy": 0.00929062289699897,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 276,
+      "events": 582,
+      "mean": 0.007985553283142089,
+      "mean_all_a": 0.005820723146343945,
+      "minus_a": 0.0021648301367981444,
+      "random_p95_b": 0.010799315291686163
+     },
+     "without_stopped_not_judged": {
+      "buys": 276,
+      "events": 582,
+      "mean": 0.007985553283142089,
+      "mean_all_a": 0.005820723146343945,
+      "minus_a": 0.0021648301367981444,
+      "random_p95_b": 0.010799315291686163
+     },
+     "overnight_flagged_trades": {}
+    },
+    "600": {
+     "buys": 363,
+     "events": 877,
+     "buy_share": 0.4139,
+     "mean": 0.0037926684528379597,
+     "mean_all_a": -0.0027554839602875387,
+     "minus_a": 0.006548152413125499,
+     "random_p95_b": 0.003947003910936973,
+     "share_of_draws_beaten": 0.948,
+     "minus_spy": 0.004337485245814578,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 363,
+      "events": 877,
+      "mean": 0.0037926684528379597,
+      "mean_all_a": -0.0027554839602875387,
+      "minus_a": 0.006548152413125499,
+      "random_p95_b": 0.003947003910936973
+     },
+     "without_stopped_not_judged": {
+      "buys": 363,
+      "events": 877,
+      "mean": 0.0037926684528379597,
+      "mean_all_a": -0.0027554839602875387,
+      "minus_a": 0.006548152413125499,
+      "random_p95_b": 0.003947003910936973
+     },
+     "overnight_flagged_trades": {}
+    }
+   },
+   "scores_as_given_not_judged": {
+    "buys": 1025,
+    "mean": 0.008213587068290328,
+    "minus_a": 0.0023852346771618743
+   },
+   "cost_sensitivity": {
+    "0": 0.0022639725404300544,
+    "0.5": 0.0023405044356986917,
+    "2": 0.0025689456817814173
+   }
+  }
+ },
+ "gap_yardstick_c": {
+  "H1": {
+   "buys": 718,
+   "events": 2146,
+   "buy_share": 0.3346,
+   "mean": -0.004792680467109457,
+   "mean_all_a": -0.0024638604004654815,
+   "minus_a": -0.002328820066643975,
+   "random_p95_b": 0.0003174059694285388,
+   "share_of_draws_beaten": 0.075,
+   "minus_spy": -0.0012675872768812076,
+   "stopped": 0,
+   "overnight_flagged": 0,
+   "without_overnight_flagged_not_judged": {
+    "buys": 718,
+    "events": 2146,
+    "mean": -0.004792680467109457,
+    "mean_all_a": -0.0024638604004654815,
+    "minus_a": -0.002328820066643975,
+    "random_p95_b": 0.0003174059694285388
+   },
+   "without_stopped_not_judged": {
+    "buys": 718,
+    "events": 2146,
+    "mean": -0.004792680467109457,
+    "mean_all_a": -0.0024638604004654815,
+    "minus_a": -0.002328820066643975,
+    "random_p95_b": 0.0003174059694285388
+   },
+   "overnight_flagged_trades": {},
+   "by_list": {
+    "500": {
+     "buys": 213,
+     "events": 687,
+     "buy_share": 0.31,
+     "mean": 0.0006902261118131246,
+     "mean_all_a": 0.003922877110857121,
+     "minus_a": -0.0032326509990439965,
+     "random_p95_b": 0.008044665012371057,
+     "share_of_draws_beaten": 0.108,
+     "minus_spy": 0.00365585754609744,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 213,
+      "events": 687,
+      "mean": 0.0006902261118131246,
+      "mean_all_a": 0.003922877110857121,
+      "minus_a": -0.0032326509990439965,
+      "random_p95_b": 0.008044665012371057
+     },
+     "without_stopped_not_judged": {
+      "buys": 213,
+      "events": 687,
+      "mean": 0.0006902261118131246,
+      "mean_all_a": 0.003922877110857121,
+      "minus_a": -0.0032326509990439965,
+      "random_p95_b": 0.008044665012371057
+     },
+     "overnight_flagged_trades": {}
+    },
+    "400": {
+     "buys": 195,
+     "events": 582,
+     "buy_share": 0.3351,
+     "mean": -0.002743848048631075,
+     "mean_all_a": -0.001513952313797909,
+     "minus_a": -0.001229895734833166,
+     "random_p95_b": 0.002722626922166161,
+     "share_of_draws_beaten": 0.369,
+     "minus_spy": -0.00046243356823579175,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 195,
+      "events": 582,
+      "mean": -0.002743848048631075,
+      "mean_all_a": -0.001513952313797909,
+      "minus_a": -0.001229895734833166,
+      "random_p95_b": 0.002722626922166161
+     },
+     "without_stopped_not_judged": {
+      "buys": 195,
+      "events": 582,
+      "mean": -0.002743848048631075,
+      "mean_all_a": -0.001513952313797909,
+      "minus_a": -0.001229895734833166,
+      "random_p95_b": 0.002722626922166161
+     },
+     "overnight_flagged_trades": {}
+    },
+    "600": {
+     "buys": 310,
+     "events": 877,
+     "buy_share": 0.3535,
+     "mean": -0.009848749573282986,
+     "mean_all_a": -0.008097309860806593,
+     "minus_a": -0.0017514397124763926,
+     "random_p95_b": -0.003512166463863364,
+     "share_of_draws_beaten": 0.26,
+     "minus_spy": -0.005156937988108008,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 310,
+      "events": 877,
+      "mean": -0.009848749573282986,
+      "mean_all_a": -0.008097309860806593,
+      "minus_a": -0.0017514397124763926,
+      "random_p95_b": -0.003512166463863364
+     },
+     "without_stopped_not_judged": {
+      "buys": 310,
+      "events": 877,
+      "mean": -0.009848749573282986,
+      "mean_all_a": -0.008097309860806593,
+      "minus_a": -0.0017514397124763926,
+      "random_p95_b": -0.003512166463863364
+     },
+     "overnight_flagged_trades": {}
+    }
+   }
+  },
+  "H5": {
+   "buys": 718,
+   "events": 2146,
+   "buy_share": 0.3346,
+   "mean": 0.007447824844264222,
+   "mean_all_a": 0.005828352391128454,
+   "minus_a": 0.0016194724531357688,
+   "random_p95_b": 0.010140705522715513,
+   "share_of_draws_beaten": 0.733,
+   "minus_spy": 0.009139714514883587,
+   "stopped": 1,
+   "overnight_flagged": 0,
+   "without_overnight_flagged_not_judged": {
+    "buys": 718,
+    "events": 2146,
+    "mean": 0.007447824844264222,
+    "mean_all_a": 0.005828352391128454,
+    "minus_a": 0.0016194724531357688,
+    "random_p95_b": 0.010140705522715513
+   },
+   "without_stopped_not_judged": {
+    "buys": 717,
+    "events": 2145,
+    "mean": 0.007507002436439803,
+    "mean_all_a": 0.005847378433616452,
+    "minus_a": 0.001659624002823351,
+    "random_p95_b": 0.009886551271957082
+   },
+   "overnight_flagged_trades": {},
+   "by_list": {
+    "500": {
+     "buys": 213,
+     "events": 687,
+     "buy_share": 0.31,
+     "mean": 0.016500485724709857,
+     "mean_all_a": 0.016792638709405616,
+     "minus_a": -0.00029215298469575934,
+     "random_p95_b": 0.022969756416413807,
+     "share_of_draws_beaten": 0.478,
+     "minus_spy": 0.020578210896539422,
+     "stopped": 1,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 213,
+      "events": 687,
+      "mean": 0.016500485724709857,
+      "mean_all_a": 0.016792638709405616,
+      "minus_a": -0.00029215298469575934,
+      "random_p95_b": 0.022969756416413807
+     },
+     "without_stopped_not_judged": {
+      "buys": 212,
+      "events": 686,
+      "mean": 0.016743330038249182,
+      "mean_all_a": 0.016868112685287588,
+      "minus_a": -0.00012478264703840586,
+      "random_p95_b": 0.023022448197297957
+     },
+     "overnight_flagged_trades": {}
+    },
+    "400": {
+     "buys": 195,
+     "events": 582,
+     "buy_share": 0.3351,
+     "mean": 0.005736591517938865,
+     "mean_all_a": 0.005820723146343945,
+     "minus_a": -8.413162840508002e-05,
+     "random_p95_b": 0.013200933307162238,
+     "share_of_draws_beaten": 0.503,
+     "minus_spy": 0.008469271789725003,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 195,
+      "events": 582,
+      "mean": 0.005736591517938865,
+      "mean_all_a": 0.005820723146343945,
+      "minus_a": -8.413162840508002e-05,
+      "random_p95_b": 0.013200933307162238
+     },
+     "without_stopped_not_judged": {
+      "buys": 195,
+      "events": 582,
+      "mean": 0.005736591517938865,
+      "mean_all_a": 0.005820723146343945,
+      "minus_a": -8.413162840508002e-05,
+      "random_p95_b": 0.013200933307162238
+     },
+     "overnight_flagged_trades": {}
+    },
+    "600": {
+     "buys": 310,
+     "events": 877,
+     "buy_share": 0.3535,
+     "mean": 0.002304191718775593,
+     "mean_all_a": -0.0027554839602875387,
+     "minus_a": 0.005059675679063132,
+     "random_p95_b": 0.004238966434683641,
+     "share_of_draws_beaten": 0.87,
+     "minus_spy": 0.0017020906507327228,
+     "stopped": 0,
+     "overnight_flagged": 0,
+     "without_overnight_flagged_not_judged": {
+      "buys": 310,
+      "events": 877,
+      "mean": 0.002304191718775593,
+      "mean_all_a": -0.0027554839602875387,
+      "minus_a": 0.005059675679063132,
+      "random_p95_b": 0.004238966434683641
+     },
+     "without_stopped_not_judged": {
+      "buys": 310,
+      "events": 877,
+      "mean": 0.002304191718775593,
+      "mean_all_a": -0.0027554839602875387,
+      "minus_a": 0.005059675679063132,
+      "random_p95_b": 0.004238966434683641
+     },
+     "overnight_flagged_trades": {}
+    }
+   }
+  }
+ },
+ "main_hold": "H5",
+ "passes_main_hold": false
+}
