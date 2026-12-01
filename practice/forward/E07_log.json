@@ -401,6 +401,18 @@
    "quote_status": "missing_or_insufficient",
    "ticker": "HFSP",
    "valid_seconds": null
+  },
+  {
+   "day": "2026-12-01",
+   "early_close": false,
+   "kind": "quote",
+   "made_utc": "2026-12-01T21:52:28Z",
+   "packet_sha256": "c91babd17354b0d3b14a72b62f4618be448f76314970d82bfab3af24a47fdefb",
+   "prev": "9436deb2eda132383ce57323ddb98da2182aa1bdbbbdbc2f6627059a0ec26f61",
+   "private_line_sha256": "fa767d6cf0311fdfc496586ed3ddcff187e4786e5a6ae0dbabdb5e7a4b401545",
+   "quote_status": "ok",
+   "ticker": "IBMO",
+   "valid_seconds": 300.0
   }
  ]
 }
