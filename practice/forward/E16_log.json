@@ -5,25 +5,25 @@
   "cooldown_void_follow_coin_slots": 0,
   "cooldown_void_wakes": 0,
   "displayed_half_spread": {
-    "median_bp": 5.739977541672905,
-    "n": 12,
-    "p90_bp": 38.78625035956213
+    "median_bp": 4.817925920320771,
+    "n": 16,
+    "p90_bp": 34.45557404190316
   },
-  "follow_observations": 33,
+  "follow_observations": 37,
   "interrupted_wakes": 0,
   "late_wakes": 0,
   "lines": {
     "main": {
       "all_in_cost_by_side": {
         "buy": {
-          "median_bp": 8.378826530611542,
-          "n": 7,
-          "p90_bp": 28.715602300480732
+          "median_bp": 6.573428320378404,
+          "n": 8,
+          "p90_bp": 28.53764712833864
         },
         "sell": {
-          "median_bp": null,
-          "n": 0,
-          "p90_bp": null
+          "median_bp": 17.851953736444713,
+          "n": 2,
+          "p90_bp": 28.287153753069255
         }
       },
       "attempt_flags": {
@@ -33,25 +33,25 @@
         "minimum_unknown": 0,
         "over_maximum": 0,
         "pair_unavailable": 0,
-        "under_minimum": 4,
+        "under_minimum": 5,
         "unplaceable_after_cash_scaling": 0,
         "void_buy": 0
       },
-      "attempts": 11,
-      "fills": 7,
+      "attempts": 15,
+      "fills": 10,
       "queued_sell_coin_wakes": 0
     },
     "shown": {
       "all_in_cost_by_side": {
         "buy": {
-          "median_bp": 7.7411255371810626,
-          "n": 8,
-          "p90_bp": 28.537647128338953
+          "median_bp": 7.103424543750017,
+          "n": 9,
+          "p90_bp": 28.35969195619699
         },
         "sell": {
-          "median_bp": null,
-          "n": 0,
-          "p90_bp": null
+          "median_bp": 18.13362385994734,
+          "n": 2,
+          "p90_bp": 28.343487777768956
         }
       },
       "attempt_flags": {
@@ -65,8 +65,8 @@
         "unplaceable_after_cash_scaling": 0,
         "void_buy": 0
       },
-      "attempts": 11,
-      "fills": 8,
+      "attempts": 14,
+      "fills": 11,
       "queued_sell_coin_wakes": 0
     }
   },
@@ -76,5 +76,5 @@
   "roster_count": 20,
   "status": "OBSERVING",
   "unavailable_wakes": 0,
-  "wakes": 3
+  "wakes": 4
 }
