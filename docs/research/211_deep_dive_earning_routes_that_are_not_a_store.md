@@ -72,6 +72,7 @@ Why it will probably not pay us (INFERENCE): these are unsolved research problem
 ## What the lead agent does next
 
 - Queue 156: an offline proof test. Stage A builds the checker in a separate machine (the main machine is short of disk) and tries a small set of problems that were already paid, blind, with no access to the published proofs. Stage B tries open problems only if Stage A passes. Pass marks, the problem list and the effort cap go on ledger row 243 before any proof attempt.
+- Added 2026-12-01 9:52 PM MT: Stage A finished at 1 of 8, below the pass mark of 2, so queue 156 stopped and Stage B was not run. [Result](212_proof_test_stage_a_result.md).
 - No account, no wallet, no fee and no logs sent during that test. If it passes, the owner's steps come to him as one list.
 - No other 211 lane gets a test. The federal design and video back-test stays on WATCH because the route needs the owner's name on contracts, which he has not asked for.
 - Idea rounds stay paused. This deep dive and 210 were owner requests.
