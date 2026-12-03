@@ -6,7 +6,7 @@ Go to [Running now](#running-now), [Next, in order](#next-in-order) or [Done](#d
 
 Before adding an idea, [screen its event count, net edge and noise](research/117_power_screen_before_data.md); a weakly powered test stays out of the price queue.
 
-Last changed: 2026-12-02 04:52 UTC
+Last changed: 2026-12-03 20:05 UTC
 
 Skip list from Round 17 (`docs/research/87_round_17_what_the_replication_libraries_say.md`, no new monthly cross-sectional equity factor sorts queued): future rounds skip trading frictions/liquidity/microstructure, size (`SMB`), short-term reversal, low-leverage, calendar/seasonal effects, long-only idiosyncratic volatility and skewness/MAX, analyst revisions, standalone accruals, and intangibles.
 
@@ -61,6 +61,8 @@ Skip list from Round 46 (`docs/research/159_idea_round_46.md`, 0 new rows queued
 Skip list from Round 47 (`docs/research/160_idea_round_47.md`, row 121 queued as a measurement only): the round asked whether a $500 account can earn the spread with small resting limit orders instead of paying it. Future rounds skip resting orders in thin small-cap US stocks (exchange realized spreads negative on average and gone within one second in the Tick Size Pilot names) and maker orders on US-reachable spot coins (measured maker markouts negative before US retail maker fees of 30 to about 100 bp a round trip). Closed-end funds, preferreds and baby bonds, and thin exchange-traded funds have no published realized-spread figure (UNKNOWN), so they are not evidence either way.
 
 ## Running now
+
+OWNER PAUSE (2026-12-03 12:49 PM MT, his words in `docs/DECISIONS.md`): all work and research is paused for a review ([doc 213](research/213_full_review_for_the_owner.md)). The hourly research loop was paused at 12:51 PM MT. Start nothing from this page, run no idea round and take no item from "Next, in order" until the owner writes that work resumes. The five forward loggers (E12, E14, E16, E17, Measurement 134) and the keep-awake helper are left running until he says whether to end them, because ending them cannot be undone; the dated chores below wait on the same answer.
 
 PAUSE NOTE (lead agent, 2026-11-26 4:48 PM MT): the loops for E06, E09, E10, E11 and Measurement 132 were stopped at 23:47 UTC on 2026-11-26 because Coinbase's Market Data Terms of Use bar this use without written consent (see STATUS). Do not restart any of them at a wake-up until the lead agent writes here that the pause is lifted. The standing-chore lines below stay as the restart record. Update 2026-11-26 4:59 PM MT, the lead agent: E09, E10, E11 and Measurement 132 will not be restarted. They are closed unjudged and unread on data terms and are replaced by E12, E13 and Measurement 133 on Binance.US data only (ledger 230 to 232, queue 135 to 137). E06 stays stopped until the lead agent rules on it. The time machine study TM07 is on hold after week 8 round one (ledger 198). The two roster watchers and the unlock logger keep running; the watchers no longer read Coinbase or Kalshi. Update 2026-11-26 5:03 PM MT, the lead agent: the practice desk workflow on GitHub is disabled and the local dispatch loop is stopped (research document 194: Alpaca republishing terms and GitHub timer terms). Do not turn either back on at a wake-up. To be rebuilt so that records with prices stay off the public repo. Update 2026-11-26 5:39 PM MT, the lead agent: E12, E13 and Measurement 133 are started (see the standing chore below); nothing else in this note changes.
 

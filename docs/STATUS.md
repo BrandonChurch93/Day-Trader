@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-02 04:52 UTC
+Last updated: 2026-12-03 20:05 UTC
 
 What has been tested and what happened. Read it after `AGENTS.md`. If another page disagrees with this one about a result, this page stands. What gets tested next is in `docs/QUEUE.md`. Words and test names are in `docs/GLOSSARY.md`.
 
@@ -15,6 +15,7 @@ What has been tested and what happened. Read it after `AGENTS.md`. If another pa
 
 Newest first. See [the scorecard](research/95_where_we_stand_after_32_tests.md) for the full scored list.
 
+- 2026-12-03 12:51 PM MT. The owner asked for a pause and a full review ([decisions](DECISIONS.md)). The hourly research loop is paused and no new research or test is started. The review is [doc 213](research/213_full_review_for_the_owner.md): 46 scored tests and 4 counted passes, none fast and none ready for real money; no AI-run test has a counted pass; no route outside trading pays an unattended agent. The five forward loggers (E12, E14, E16, E17, Measurement 134) are still running because they cannot be paused, only ended; whether to end them is with the owner.
 - 2026-12-01 9:51 PM MT. Proof test 156, Stage A (ledger 243): 1 of 8, below the pass mark of 2. Eight blind provers each tried to re-prove one target that Conjectures.io had already paid for, with the offline checker and no web. One was accepted and confirmed on a second machine (Green47, a refutation, 28 minutes); it was the smallest award of the eight. The other seven never had a complete candidate. Queue 156 stops; nothing was sent to the site and no money was involved. [Result page](research/212_proof_test_stage_a_result.md).
 - 2026-12-01: deep dive 211 (queue 155, owner request): earning routes that are not a store, nine lanes, 161 claims re-checked (103 confirmed, 42 partly, 7 not found, 7 wrong, 2 blocked). No route is proven to pay within weeks with an agent working unattended. One offline test is left: machine-checked maths proofs for Conjectures.io bounties (any model allowed, 43 rewards paid, low odds), now queue 156. Patent prior-art contests, plugin and answer bounties, tax liens and Prosper were ruled out by the second check; federal small purchases, invoice audits and AI-lab task sets are on watch. See [211](research/211_deep_dive_earning_routes_that_are_not_a_store.md).
 - 2026-11-30 8:53 PM MT. [Deep dive 210, businesses an agent can build and run](research/210_deep_dive_businesses_an_agent_can_build_and_run.md) (queue 154, no ledger row: no count or test was run): MEASURED, 206 methods screened in ten lanes and the top claims re-opened by five second checkers. No method came through as a business an agent can build and run alone with evidence that an ordinary newcomer earns from it; every lane's first-choice test was weakened or closed by the second check. Lead ruling: no build. Three measurements that cost no cash stay on a short list (one JetBrains paid plugin, one Eloquens spreadsheet posted by hand, one xTool Atomm generator that needs a real cut); none is started and each needs an account in the owner's name.
