@@ -5,25 +5,25 @@
   "cooldown_void_follow_coin_slots": 0,
   "cooldown_void_wakes": 0,
   "displayed_half_spread": {
-    "median_bp": 4.817925920320771,
-    "n": 16,
-    "p90_bp": 34.45557404190316
+    "median_bp": 5.064343128725037,
+    "n": 21,
+    "p90_bp": 37.599957633850224
   },
-  "follow_observations": 37,
+  "follow_observations": 50,
   "interrupted_wakes": 0,
   "late_wakes": 0,
   "lines": {
     "main": {
       "all_in_cost_by_side": {
         "buy": {
-          "median_bp": 6.573428320378404,
-          "n": 8,
-          "p90_bp": 28.53764712833864
+          "median_bp": 7.722091263981261,
+          "n": 10,
+          "p90_bp": 30.76574776253788
         },
         "sell": {
-          "median_bp": 17.851953736444713,
-          "n": 2,
-          "p90_bp": 28.287153753069255
+          "median_bp": 4.8079537156640315,
+          "n": 3,
+          "p90_bp": 25.67835374891312
         }
       },
       "attempt_flags": {
@@ -37,21 +37,21 @@
         "unplaceable_after_cash_scaling": 0,
         "void_buy": 0
       },
-      "attempts": 15,
-      "fills": 10,
+      "attempts": 18,
+      "fills": 13,
       "queued_sell_coin_wakes": 0
     },
     "shown": {
       "all_in_cost_by_side": {
         "buy": {
-          "median_bp": 7.103424543750017,
-          "n": 9,
-          "p90_bp": 28.35969195619699
+          "median_bp": 7.7411255371810626,
+          "n": 10,
+          "p90_bp": 30.765747762537245
         },
         "sell": {
-          "median_bp": 18.13362385994734,
-          "n": 2,
-          "p90_bp": 28.343487777768956
+          "median_bp": 5.371293962670313,
+          "n": 3,
+          "p90_bp": 25.791021798313555
         }
       },
       "attempt_flags": {
@@ -61,13 +61,13 @@
         "minimum_unknown": 0,
         "over_maximum": 0,
         "pair_unavailable": 0,
-        "under_minimum": 3,
+        "under_minimum": 5,
         "unplaceable_after_cash_scaling": 0,
         "void_buy": 0
       },
-      "attempts": 14,
-      "fills": 11,
-      "queued_sell_coin_wakes": 0
+      "attempts": 18,
+      "fills": 13,
+      "queued_sell_coin_wakes": 2
     }
   },
   "missed_wakes": 0,
@@ -76,5 +76,5 @@
   "roster_count": 20,
   "status": "OBSERVING",
   "unavailable_wakes": 0,
-  "wakes": 4
+  "wakes": 5
 }
