@@ -4,17 +4,17 @@
   "cards": {
     "F": {
       "closed_by_line": {
-        "random": 1,
-        "rule": 1,
-        "scout": 1
+        "random": 2,
+        "rule": 2,
+        "scout": 2
       },
       "closed_pairs": {
-        "scout-rule": 1
+        "scout-rule": 2
       },
       "entries_by_line_and_status": {
-        "random:ok": 1,
-        "rule:ok": 1,
-        "scout:ok": 1
+        "random:ok": 2,
+        "rule:ok": 2,
+        "scout:ok": 2
       },
       "judging_count": 150,
       "open_by_line": {
@@ -22,24 +22,24 @@
         "rule": 0,
         "scout": 0
       },
-      "signals": 1,
+      "signals": 2,
       "void_filters": 0
     },
     "S": {
       "closed_by_line": {
-        "random": 25,
-        "scout_second": 15,
-        "scout_small": 25
+        "random": 27,
+        "scout_second": 17,
+        "scout_small": 27
       },
       "closed_pairs": {
-        "scout_second-random": 25,
-        "scout_small-random": 25
+        "scout_second-random": 27,
+        "scout_small-random": 27
       },
       "entries_by_line_and_status": {
-        "random:ok": 31,
-        "scout_second:ok": 20,
+        "random:ok": 33,
+        "scout_second:ok": 22,
         "scout_second:pass": 11,
-        "scout_small:ok": 31
+        "scout_small:ok": 33
       },
       "judging_count": 240,
       "open_by_line": {
@@ -47,7 +47,7 @@
         "scout_second": 5,
         "scout_small": 6
       },
-      "signals": 31,
+      "signals": 33,
       "void_filters": 0
     },
     "W": {
@@ -59,14 +59,18 @@
       "closed_pairs": {
         "scout-rule": 0
       },
-      "entries_by_line_and_status": {},
+      "entries_by_line_and_status": {
+        "random:ok": 1,
+        "rule:ok": 1,
+        "scout:ok": 1
+      },
       "judging_count": 60,
       "open_by_line": {
-        "random": 0,
-        "rule": 0,
-        "scout": 0
+        "random": 1,
+        "rule": 1,
+        "scout": 1
       },
-      "signals": 0,
+      "signals": 1,
       "void_filters": 0
     }
   },
@@ -76,17 +80,17 @@
     "limit": 5,
     "of": 20
   },
-  "scout_calls": 63,
+  "scout_calls": 69,
   "scout_error_status": {},
   "scout_ignored_replies": 1,
   "scout_no_runner": 0,
   "scout_status": {
-    "ok": 63
+    "ok": 69
   },
   "status": "STARTED",
   "stop": null,
   "void_reasons": {},
   "wake_counts": {
-    "wake": 123
+    "wake": 132
   }
 }
